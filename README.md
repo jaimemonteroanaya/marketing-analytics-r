@@ -86,7 +86,11 @@ In the app-installation data, the column `app` is the identifier of each app, no
 ## Project structure
 
 ```
-├── data/                           course datasets (.Rdata)
+├── data/
+│   ├── U2 ex1.Rdata
+│   ├── U2 ex2.Rdata
+│   ├── U2 ex3.Rdata
+│   └── exercises_data.Rdata
 ├── src/
 │   ├── 01_seatscom_promotion.R
 │   ├── 02_app_installation_drivers.R
@@ -105,7 +109,12 @@ source("src/03_lynx_supermarkets.R")
 
 ## Data
 
-The datasets were provided in the *Marketing in the Digital Age* course as `.Rdata` files and are in the [`data/`](data/) folder (see the list there).
+The datasets were provided in the *Marketing in the Digital Age* course as `.Rdata` files:
+
+- `data/U2 ex1.Rdata`: object `promo_data`, used by `src/01_seatscom_promotion.R`.
+- `data/U2 ex2.Rdata`: object `customer_data_augmented` (Outdooring), used by `src/02_app_installation_drivers.R`.
+- `data/U2 ex3.Rdata`: object `customer_data_augmented` (PowerYS), used by `src/02_app_installation_drivers.R`.
+- `data/exercises_data.Rdata`: objects `lynx` and `canyonero`, used by `src/03_lynx_supermarkets.R` and `src/04_canyonero_motors.R`.
 
 ---
 
