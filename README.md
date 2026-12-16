@@ -1,6 +1,6 @@
 # Marketing Analytics in R
 
-Five business cases from the *Marketing in the Digital Age* course, solved in **R**: what makes customers buy or install, and how to split a market into segments worth targeting.
+Four business cases from the *Marketing in the Digital Age* course, solved in **R**: what makes customers buy or install, and how to split a market into segments worth targeting.
 
 | | Case | Question | Methods |
 |---|---|---|---|
