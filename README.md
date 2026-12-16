@@ -14,7 +14,7 @@ Five business cases from the *Marketing in the Digital Age* course, solved in **
 ## 1. Buyer behavior: what makes customers buy or install
 
 ### Seatscom: response to an online promotion
-[`seatscom_promotion.R`](01-buyer-behavior/seatscom_promotion.R) · 19,342 customers, 0.58% bought
+[`01_seatscom_promotion.R`](src/01_seatscom_promotion.R) · 19,342 customers, 0.58% bought
 
 - **Household size** and **age** reduce the chance of buying: each extra household member cuts the odds by 41%, and each extra year of age by 16%.
 - **Income** increases it: +32% odds per €1,000 of monthly household income.
@@ -22,7 +22,7 @@ Five business cases from the *Marketing in the Digital Age* course, solved in **
 - A higher offered **price** goes with *more* purchases (odds ×2.7 per unit). Because each customer was offered a different sofa model based on past purchases, this most likely reflects that higher-value models went to more interested customers. It is not a causal price effect.
 
 ### Outdooring vs. PowerYS: drivers of app installations
-[`app_installation_drivers.R`](01-buyer-behavior/app_installation_drivers.R) · the same model applied to two app companies
+[`02_app_installation_drivers.R`](src/02_app_installation_drivers.R) · the same model applied to two app companies
 
 | Driver (odds ratio) | Outdooring: outdoor apps | PowerYS: productivity apps |
 |---|---|---|
@@ -46,7 +46,7 @@ Five business cases from the *Marketing in the Digital Age* course, solved in **
 ## 2. Customer segmentation
 
 ### Lynx Supermarkets
-[`lynx_supermarkets.R`](02-customer-segmentation/lynx_supermarkets.R) · survey of 909 customers
+[`03_lynx_supermarkets.R`](src/03_lynx_supermarkets.R) · survey of 909 customers
 
 **Group differences**
 - Spending and purchase frequency do **not** differ by gender or habitat, but they differ strongly by **age** (ANOVA, p < 0.001): average spend per visit rises from €26 for 18–35-year-olds to €106 for customers aged 66 or more.
@@ -67,7 +67,7 @@ Five business cases from the *Marketing in the Digital Age* course, solved in **
 **Recommendation:** for the online channel, target the **premium online shoppers**. They spend almost three times as much per visit, 92% are willing to buy online and most live in cities. The mainstream segment remains the core of the physical discount stores.
 
 ### Canyonero Motor Company
-[`canyonero_motors.R`](02-customer-segmentation/canyonero_motors.R) · 1,203 newsletter subscribers
+[`04_canyonero_motors.R`](src/04_canyonero_motors.R) · 1,203 newsletter subscribers
 
 | Segment | Size | Willingness to pay | Values most | Income | Household | Age | Urban | Male |
 |---|---|---|---|---|---|---|---|---|
@@ -79,21 +79,33 @@ Five business cases from the *Marketing in the Digital Age* course, solved in **
 
 ---
 
+## Note on the model
+
+In the app-installation data, the column `app` is the identifier of each app, not a measurement, so it is not used as a numeric predictor. The model uses `already` instead: the number of the company's apps the user already has.
+
+## Project structure
+
+```
+├── data/                           course datasets (.Rdata)
+├── src/
+│   ├── 01_seatscom_promotion.R
+│   ├── 02_app_installation_drivers.R
+│   ├── 03_lynx_supermarkets.R
+│   └── 04_canyonero_motors.R
+└── images/                         charts shown above
+```
+
 ## Run it
 
 The scripts use base R and the `stats` package only. Open the repository folder as the working directory and run each script, for example:
 
 ```r
-source("02-customer-segmentation/lynx_supermarkets.R")
+source("src/03_lynx_supermarkets.R")
 ```
 
 ## Data
 
-The datasets were provided by the course teacher as `.Rdata` files and are **not included** in this repository. To run the scripts, place the course files in the [`data/`](data/) folder (see the list there).
-
-## Note on the model
-
-In the app-installation data, the column `app` is the identifier of each app, not a measurement, so it is not used as a numeric predictor. The model uses `already` instead: the number of the company's apps the user already has.
+The datasets were provided in the *Marketing in the Digital Age* course as `.Rdata` files and are in the [`data/`](data/) folder (see the list there).
 
 ---
 
